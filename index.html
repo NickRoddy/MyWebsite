@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicholas Rekaris</title>
+<meta name="description" content="Nicholas Rekaris, cybersecurity student at Johnson &amp; Wales University and IT service desk analyst. Experience, projects, skills, and contact links.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: one narrow reading column, sticky name bar, sections separated by space and a mono label rail. */
+:root{
+  --bg:#f6f8fa; --surface:#ffffff; --fg:#14202b; --muted:#566574; --line:#dbe2e8;
+  --accent:#1d4ed8; --accent-soft:#e3ebfd; --placeholder:#8a5a00; --placeholder-bg:#fff3d6;
+  --display:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e151c; --surface:#141d26; --fg:#e6edf3; --muted:#9aa9b7; --line:#263543;
+  --accent:#7aa2ff; --accent-soft:#1a2740; --placeholder:#f0c46a; --placeholder-bg:#33290f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e151c; --surface:#141d26; --fg:#e6edf3; --muted:#9aa9b7; --line:#263543;
+  --accent:#7aa2ff; --accent-soft:#1a2740; --placeholder:#f0c46a; --placeholder-bg:#33290f; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.wrap{max-width:760px;margin:0 auto}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+header.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:20px;border-bottom:1px solid var(--line)}
+.mark{font-family:var(--mono);font-size:13px;color:var(--muted);letter-spacing:.02em}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+nav a{color:var(--fg);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{padding-block:64px 48px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.hero-text{min-width:0}
+.portrait{width:220px;height:220px;flex:none;border-radius:50%;object-fit:cover;object-position:50% 30%;border:1px solid var(--line);background:var(--surface)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
+h1{font-family:var(--display);font-size:clamp(2.4rem,7vw,3.6rem);line-height:1.05;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+.lede{font-size:1.15rem;color:var(--muted);max-width:60ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none;font-weight:500;font-size:15px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn.primary:hover{color:var(--bg);opacity:.9}
+section{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 32px;padding-block:40px;border-top:1px solid var(--line)}
+section>h2{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:6px 0 0;font-weight:500}
+.body{min-width:0;display:flex;flex-direction:column;gap:28px}
+.body p{margin:0;max-width:62ch}
+h3{font-family:var(--display);font-size:1.15rem;margin:0 0 2px;font-weight:600}
+.meta{font-family:var(--mono);font-size:12.5px;color:var(--muted);margin:0 0 8px}
+ul{margin:8px 0 0;padding-left:1.1rem;display:flex;flex-direction:column;gap:6px}
+.ph{background:var(--placeholder-bg);color:var(--placeholder);padding:1px 6px;border-radius:4px;font-family:var(--mono);font-size:.88em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{font-family:var(--mono);font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.skillrow h3{font-size:1rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+.proj a.repo{font-family:var(--mono);font-size:13px}
+footer{padding-block:32px 48px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+@media (max-width:640px){section{grid-template-columns:minmax(0,1fr);gap:16px}.hero{padding-block:44px 32px;flex-direction:column-reverse;align-items:flex-start;gap:28px}.portrait{width:132px;height:132px}}
+@media (prefers-reduced-motion:no-preference){.btn,nav a{transition:color .15s,border-color .15s,opacity .15s}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="bar">
+    <span class="mark">nicholas@rekaris:~$</span>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-text">
+    <p class="eyebrow">Cybersecurity student · Providence, RI</p>
+    <h1>Nicholas Rekaris</h1>
+    <p class="lede">Cybersecurity student at Johnson &amp; Wales University and IT service desk analyst, building a foundation in networking, low-level programming, and security fundamentals.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.linkedin.com/in/nicholas-rekaris-42a8a8426/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/NickRoddy" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="#experience">View experience</a>
+    </div>
+    </div>   
+    <img class="portrait" src="photo.jpg" width="220" height="220" alt="Portrait of Nicholas Rekaris">
+
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="body">
+      <p>I'm a junior at Johnson &amp; Wales University earning a B.S. in Cyber Security (expected May 2028). I've made the Dean's List every semester and hold a 3.7 GPA.</p>
+      <p>Day to day, I work the IT service desk, where I troubleshoot hardware, software, and network problems for students, faculty, and staff. I'm still exploring which area of security I want to specialize in, and I'm studying for CompTIA Security+ while I decide.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="body">
+      <div>
+        <h3>Service Desk Student Assistant</h3>
+        <p class="meta">Providence, RI · Oct 2026 to present</p>
+        <ul>
+          <li>Provide technical support and troubleshooting for students, faculty, and staff, resolving hardware, software, and network connectivity issues.</li>
+          <li>Handle incident management and problem diagnosis for computers, printers, user accounts, and other IT systems.</li>
+          <li>Maintain IT documentation and tickets to keep incident resolution timely and consistent.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Neighborhood Expert, Applebee's Grill &amp; Bar</h3>
+        <p class="meta">Cranston, RI and Seekonk, MA · Jan 2023 to present</p>
+        <ul>
+          <li>Mentor and train new team members as one of the restaurant's most experienced staff.</li>
+          <li>Represent the brand in meetings about upcoming promotions and menu items.</li>
+          <li>Three-time Employee of the Month.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Johnson &amp; Wales University</h3>
+        <p class="meta">B.S. Cyber Security · Aug 2024 to expected May 2028 · 3.7 GPA · Dean's List</p>
+      </div>
+      <div>
+        <h3>CyberSecurity Club, National CyberSecurity Student Association</h3>
+        <p class="meta">Member</p>
+        <p>Hands-on exposure to cybersecurity concepts through club activities and discussions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="body">
+      <div class="proj">
+        <h3>Dice game in MASM assembly</h3>
+        <p>A text-based dice game for my assembly class, built in Visual Studio with a partner. Players start with $100 and roll two dice: a total of 7 or 11 wins $10, a total of 2, 3, or 12 loses $10, and anything else is a push. Games can be saved and loaded to continue later, and a balance of zero returns the player to the main menu.</p>
+        <p>The hardest part was collaborating with a partner through git. Working through merge problems taught me how version control works and why teams rely on it.</p>
+        <div class="chips"><span class="chip">MASM</span><span class="chip">x86 Assembly</span><span class="chip">Visual Studio</span><span class="chip">Git</span></div>
+        <p style="margin-top:12px"><a class="repo" href="https://github.com/NickRoddy/Dice-Game" target="_blank" rel="noopener">github.com/NickRoddy/Dice-Game →</a></p>
+      </div>
+      <div class="proj">
+        <h3>Campus Fan Fest</h3>
+        <p>A distributed event reservation system for campus events, built as a class project. Attendees can view events, request reservations, and check the status of a reservation.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Redis</span><span class="chip">PostgreSQL</span></div>
+        <p style="margin-top:12px"><a class="repo" href="https://github.com/NickRoddy/Campus-Fan-Fest" target="_blank" rel="noopener">github.com/NickRoddy/Campus-Fan-Fest →</a></p>
+      </div>
+      <div class="proj">
+        <h3>NCL Fall 2026 Team Game</h3>
+        <p>Competed with my JWU team in the National Cyber League's Team Game, a real-time capture-the-flag event powered by Cyber Skyline. We placed 428th out of 3,034 student teams (86th percentile), scoring 1,720 of 3,000 points against an average of 1,427 and answering 74.0% of challenges correctly.</p>
+        <ul>
+          <li>Forensics: full marks, 100th percentile</li>
+          <li>Web application exploitation and cryptography: 91st percentile each</li>
+          <li>Also scored in log analysis, network traffic analysis, open source intelligence, and password cracking</li>
+        </ul>
+        <div class="chips"><span class="chip">CTF</span><span class="chip">Forensics</span><span class="chip">Cryptography</span><span class="chip">Web exploitation</span><span class="chip">Teamwork</span></div>
+        <p style="margin-top:12px"><a class="repo" href="https://cyberskyline.com/report/PK7X155CC3XA" target="_blank" rel="noopener">Verify the scouting report →</a></p>
+      </div>
+      <p style="color:var(--muted)">More work is on <a href="https://github.com/NickRoddy" target="_blank" rel="noopener">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="body">
+      <div class="skillrow"><h3>Languages</h3><div class="chips"><span class="chip">Assembly</span><span class="chip">C</span><span class="chip">Python</span><span class="chip">SQL</span></div></div>
+      <div class="skillrow"><h3>Tools and frameworks</h3><div class="chips"><span class="chip">FastAPI</span><span class="chip">Redis</span><span class="chip">PostgreSQL</span><span class="chip">Git</span><span class="chip">Visual Studio</span></div></div>
+      <div class="skillrow"><h3>Technical</h3><div class="chips"><span class="chip">Networking (subnetting, TCP/IP)</span><span class="chip">Database management</span><span class="chip">Security basics (CIA triad, scam identification)</span><span class="chip">IT troubleshooting</span><span class="chip">Ticketing and documentation</span></div></div>
+      <div class="skillrow"><h3>Working style</h3><div class="chips"><span class="chip">Problem solving</span><span class="chip">Critical thinking</span><span class="chip">Teamwork</span><span class="chip">Adaptability</span><span class="chip">Customer service</span></div></div>
+      <div class="skillrow"><h3>Certifications</h3><div class="chips"><span class="chip">CompTIA Security+ (in progress)</span></div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="body">
+      <p>The fastest way to reach me is LinkedIn or email. My code is on GitHub.</p>
+      <p>Email: <a href="mailto:nicholasrekaris@gmail.com">nicholasrekaris@gmail.com</a></p>
+      <div class="btns">
+        <a class="btn primary" href="https://www.linkedin.com/in/nicholas-rekaris-42a8a8426/" target="_blank" rel="noopener">Message on LinkedIn</a>
+        <a class="btn" href="https://github.com/NickRoddy" target="_blank" rel="noopener">See my code</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><span>© 2026 Nicholas Rekaris</span><span>Last updated December 2026</span></footer>
+</div>
+</body>
+</html>
